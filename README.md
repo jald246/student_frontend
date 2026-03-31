@@ -1,8 +1,15 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
+First download node_js_project from repository
+& 
+Set up .env file with mongoDB
 
-First, run the development server:
+Then use npm start to run this project on http://localhost:3001
+
+--
+
+Then, you run the development server:
 
 ```bash
 npm run dev
